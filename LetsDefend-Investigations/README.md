@@ -1,6 +1,6 @@
 # LetsDefend — SOC Investigation Reports
 
-**AI editing**
+**Reports are written from my own investigation notes and edited with AI assistance.**
 
 Hands-on SOC alert investigations completed on the LetsDefend platform. Each report documents the full investigation process: triage, threat intelligence, traffic and endpoint analysis, and remediation. 
 
